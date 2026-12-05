@@ -42,3 +42,6 @@ exec /usr/lib/xdg-desktop-portal -r & /usr/lib/xdg-desktop-portal-wlr
 exec wl-paste --watch cliphist store
 exec gammastep-indicator
 
+
+# Автоповорот экрана (sway сам не умеет; см. ~/.config/sway/autorotate.sh)
+exec ~/.config/sway/autorotate.sh

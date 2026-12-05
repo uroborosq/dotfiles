@@ -45,6 +45,7 @@
             "sway/mode",
             "sway/workspaces",
             "custom/cpu",
+            "custom/cpu-cores",
             "custom/gpu",
             "custom/iowait",
             "custom/cpu-freq"

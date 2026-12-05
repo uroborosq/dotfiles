@@ -5,8 +5,8 @@ set $floating_term kitty --class=terminal-floating
 ### Комбинации клавиш
 
 #bindsym --to-code $mod+d exec $floating_term sway-launcher-desktop
-bindsym --to-code $mod+d exec kitty --class=launcher -o remember_window_size=no -o window_padding_width=6 ~/.config/sway-launcher-desktop/launcher
-#bindsym --to-code $mod+d exec wofi --allow-images --insensitive true --show drun -a -w 1
+#bindsym --to-code $mod+d exec kitty --class=launcher -o remember_window_size=no -o window_padding_width=6 ~/.config/sway-launcher-desktop/launcher
+bindsym --to-code $mod+d exec wofi --allow-images --insensitive true --show drun -a -w 1
 
 bindsym $mod+Return exec KITTY_QUICK=1 kitten quick-access-terminal -o columns=$(echo "4 * $(swaymsg -r -t get_outputs | jq '.[] | select(.focused == true) | .rect.width') / 5" | bc)px 
 bindsym $mod+Mod1+Return exec $term
