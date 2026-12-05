@@ -97,6 +97,9 @@ dotfiles:
   d_gammastep:
     src: config/gammastep
     dst: ~/.config/gammastep
+  f_gruvboxmaterialdark.colors:
+    src: local/share/color-schemes/GruvboxMaterialDark.colors
+    dst: ~/.local/share/color-schemes/GruvboxMaterialDark.colors
 profiles:
   NB-3814:
     dotfiles:
@@ -126,6 +129,7 @@ profiles:
     - d_yazi
     - f_playerctld.service
     - d_gammastep
+    - f_gruvboxmaterialdark.colors
   TopDesktop:
     include:
     - NB-3814

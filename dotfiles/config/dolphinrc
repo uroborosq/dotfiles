@@ -18,3 +18,6 @@ Places Icons Static Size=22
 [MainWindow]
 MenuBar=Disabled
 ToolBarsMovable=Disabled
+
+[UiSettings]
+ColorScheme=GruvboxMaterialDark
