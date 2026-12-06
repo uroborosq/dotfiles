@@ -1,0 +1,12 @@
+version: 3
+
+tasks:
+  install:
+    cmds:
+      - dotdrop --cfg=dotdrop-user.yml install -f
+      - sudo dotdrop --cfg=dotdrop-root.yml install -f
+
+  update:
+    cmds:
+      - dotdrop --cfg=dotdrop-user.yml update -f
+      - sudo dotdrop --cfg=dotdrop-root.yml update -f

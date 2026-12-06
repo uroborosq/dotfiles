@@ -15,6 +15,13 @@ input type:keyboard {
     xkb_numlock enable
 }
 
+# K:04 sends Colemak-DH from firmware; ru_cdh (~/.config/xkb/symbols/ru_cdh)
+# keeps ЙЦУКЕН on its usual physical keys. Other keyboards keep plain ru.
+#input "57638:116:Ergohaven_K:04" {
+#    xkb_layout us,ru_cdh
+#    xkb_variant "altgr-intl,"
+#}
+
 input type:mouse {
     accel_profile flat
 }
@@ -22,6 +29,11 @@ input type:mouse {
 input "57638:116:Ergohaven_K:04_Mouse" {
   accel_profile flat
   scroll_factor 0.05
+}
+
+input "13922:8196:Pwnage_Wireless_Gaming_Mouse_V3" {
+    accel_profile flat
+    pointer_accel -0.5
 }
 
 
