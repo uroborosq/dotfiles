@@ -8,6 +8,10 @@ fi
 # The following lines were added by compinstall
 zstyle :compinstall filename "$HOME/.zshrc"
 
+# go-task completion (binary is go-task, `task` is an alias): ~/.zsh/completions/_task
+# fpath must be set before compinit
+fpath=(~/.zsh/completions $fpath)
+
 autoload -Uz compinit
 compinit
 # End of lines added by compinstall
@@ -162,10 +166,6 @@ claude() {
         command claude "$@"
     fi
 }
-
-# go-task completion (binary is go-task, `task` is an alias); regenerate with:
-# go-task --completion zsh, see ~/.zsh/completions/_go-task
-fpath=(~/.zsh/completions $fpath)
 
 # zoxide (z, zi); keep at the end of .zshrc
 eval "$(zoxide init zsh)"
