@@ -41,6 +41,10 @@ title_align center
 #    blur enable;
 #}
 
+layer_effects waybar {
+    blur enable;
+}
+
 
 font pango:Mononoki Nerd Font 12
 

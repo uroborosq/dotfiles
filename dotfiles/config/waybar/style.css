@@ -9,7 +9,7 @@
 
 /* ── Палитра ─────────────────────────────────────────────── */
 
-@define-color wb_background #32302f; /* bg0 */
+@define-color wb_background alpha(#32302f, 0.5); /* bg0 */
 @define-color wb_hover      #504945; /* bg3 */
 @define-color wb_text       #d4be98; /* fg0 */
 @define-color wb_border     #7c6f64; /* grey0 */
